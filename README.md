@@ -20,7 +20,7 @@
 
 \- Docker Compose Version: 5.8.1
 
-\- Python Version: 3.10.12
+\- Python Version: 3.11.6
 
 \- Jupyter Notebook: JupyterLab
 
