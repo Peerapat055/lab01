@@ -1,0 +1,11 @@
+﻿services:
+  jupyter:
+    image: jupyter/scipy-notebook:latest
+    container_name: lab01-jupyter
+    ports:
+      - "8888:8888"
+    volumes:
+      - ./notebooks:/home/jovyan/work
+    environment:
+      - JUPYTER_TOKEN=bigdata123
+    restart: unless-stopped
